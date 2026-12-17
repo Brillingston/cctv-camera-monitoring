@@ -1,0 +1,15 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+const int FREQUENT_DISCONNECTION_LIMIT = 3;
+const double OFFLINE_THRESHOLD_MINUTES = 60.0;
+const int HOURLY_FAILURE_LIMIT = 3;
+const double HIGH_RISK_LIMIT = 60.0;
+const double MEDIUM_RISK_LIMIT = 30.0;
+const double MAX_DISCONNECTION_SCORE = 4.0;
+const double MAX_PACKET_LOSS = 10.0;
+const double MAX_LATENCY = 500.0;
+const int HEARTBEAT_INTERVAL_SECONDS = 10;
+const int HEARTBEAT_TIMEOUT_SECONDS = 5;
+const int HEARTBEAT_MONITORING_SECONDS = 60;
+const int HEARTBEAT_FAILURE_LIMIT = 2;
+#endif

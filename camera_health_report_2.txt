@@ -1,0 +1,699 @@
+============================================================
+ CCTV CAMERA HEALTH AND RISK REPORT
+============================================================
+
+STORE ID: STORE201
+------------------------------------------------------------
+
+Camera ID: CAM01
+Location: Main Entrance
+Camera Type: IP
+Current Status: ONLINE
+Uptime: 3300.00 minutes (100.00%)
+Downtime: 0.00 minutes (0.00%)
+Disconnections: 0
+Average Recovery Time: 0.00 minutes
+Average Packet Loss: 0.56%
+Average Latency: 25.78 ms
+Risk Score: 2.14 / 100 (LOW)
+Maintenance Recommendation: No immediate maintenance action indicated; continue routine monitoring.
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 12:00:00 -> ONLINE
+ 2026-12-14 16:00:00 -> ONLINE
+ 2026-12-14 20:00:00 -> ONLINE
+ 2026-12-15 00:00:00 -> ONLINE
+ 2026-12-15 04:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-15 16:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM02
+Location: Billing Counter
+Camera Type: Dome
+Current Status: ONLINE
+Uptime: 3300.00 minutes (100.00%)
+Downtime: 0.00 minutes (0.00%)
+Disconnections: 0
+Average Recovery Time: 0.00 minutes
+Average Packet Loss: 0.56%
+Average Latency: 25.78 ms
+Risk Score: 2.14 / 100 (LOW)
+Maintenance Recommendation: No immediate maintenance action indicated; continue routine monitoring.
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 12:00:00 -> ONLINE
+ 2026-12-14 16:00:00 -> ONLINE
+ 2026-12-14 20:00:00 -> ONLINE
+ 2026-12-15 00:00:00 -> ONLINE
+ 2026-12-15 04:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-15 16:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM03
+Location: Warehouse
+Camera Type: PTZ
+Current Status: ONLINE
+Uptime: 3044.00 minutes (92.24%)
+Downtime: 256.00 minutes (7.76%)
+Disconnections: 4
+Average Recovery Time: 64.00 minutes
+Average Packet Loss: 9.44%
+Average Latency: 406.67 ms
+Risk Score: 62.87 / 100 (HIGH)
+Maintenance Recommendation: Inspect network stability and camera power; repeated disconnections detected.
+Hourly disconnection counts:
+ Hour 9:00 - 3 failure(s) [REPEATED FAILURE PATTERN]
+ Hour 12:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 09:02:00 -> ONLINE
+ 2026-12-14 09:04:00 -> OFFLINE
+ 2026-12-14 09:06:00 -> ONLINE
+ 2026-12-14 09:08:00 -> OFFLINE
+ 2026-12-14 09:20:00 -> ONLINE
+ 2026-12-14 12:00:00 -> OFFLINE
+ 2026-12-14 16:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM04
+Location: Loading Bay
+Camera Type: Bullet
+Current Status: ONLINE
+Uptime: 2684.00 minutes (81.33%)
+Downtime: 616.00 minutes (18.67%)
+Disconnections: 4
+Average Recovery Time: 154.00 minutes
+Average Packet Loss: 10.44%
+Average Latency: 446.67 ms
+Risk Score: 69.40 / 100 (HIGH)
+Maintenance Recommendation: Inspect network stability and camera power; repeated disconnections detected.
+Hourly disconnection counts:
+ Hour 9:00 - 3 failure(s) [REPEATED FAILURE PATTERN]
+ Hour 10:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 09:02:00 -> ONLINE
+ 2026-12-14 09:04:00 -> OFFLINE
+ 2026-12-14 09:06:00 -> ONLINE
+ 2026-12-14 09:08:00 -> OFFLINE
+ 2026-12-14 09:20:00 -> ONLINE
+ 2026-12-14 10:00:00 -> OFFLINE
+ 2026-12-14 20:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM05
+Location: Customer Area
+Camera Type: IP
+Current Status: ONLINE
+Uptime: 3210.00 minutes (97.27%)
+Downtime: 90.00 minutes (2.73%)
+Disconnections: 2
+Average Recovery Time: 45.00 minutes
+Average Packet Loss: 5.78%
+Average Latency: 202.22 ms
+Risk Score: 33.10 / 100 (MEDIUM)
+Maintenance Recommendation: Ask network administrator to inspect packet loss, latency and switch connectivity.
+Hourly disconnection counts:
+ Hour 10:00 - 1 failure(s)
+ Hour 12:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 10:00:00 -> OFFLINE
+ 2026-12-14 10:30:00 -> ONLINE
+ 2026-12-14 14:00:00 -> ONLINE
+ 2026-12-14 18:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> OFFLINE
+ 2026-12-15 13:00:00 -> ONLINE
+ 2026-12-15 18:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+STORE SUMMARY
+Cameras: 5 | Online: 5 | Offline: 0
+
+STORE ID: STORE202
+------------------------------------------------------------
+
+Camera ID: CAM06
+Location: Main Entrance
+Camera Type: IP
+Current Status: ONLINE
+Uptime: 3292.00 minutes (99.76%)
+Downtime: 8.00 minutes (0.24%)
+Disconnections: 4
+Average Recovery Time: 2.00 minutes
+Average Packet Loss: 0.30%
+Average Latency: 20.33 ms
+Risk Score: 26.50 / 100 (LOW)
+Maintenance Recommendation: Inspect network stability and camera power; repeated disconnections detected.
+Hourly disconnection counts:
+ Hour 9:00 - 4 failure(s) [REPEATED FAILURE PATTERN]
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 09:02:00 -> ONLINE
+ 2026-12-14 09:04:00 -> OFFLINE
+ 2026-12-14 09:06:00 -> ONLINE
+ 2026-12-14 09:08:00 -> OFFLINE
+ 2026-12-14 09:10:00 -> ONLINE
+ 2026-12-14 09:12:00 -> OFFLINE
+ 2026-12-14 09:14:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM07
+Location: Billing Counter
+Camera Type: Dome
+Current Status: ONLINE
+Uptime: 3266.00 minutes (98.97%)
+Downtime: 34.00 minutes (1.03%)
+Disconnections: 4
+Average Recovery Time: 8.50 minutes
+Average Packet Loss: 0.30%
+Average Latency: 20.33 ms
+Risk Score: 26.77 / 100 (LOW)
+Maintenance Recommendation: Inspect network stability and camera power; repeated disconnections detected.
+Hourly disconnection counts:
+ Hour 9:00 - 3 failure(s) [REPEATED FAILURE PATTERN]
+ Hour 10:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 09:03:00 -> ONLINE
+ 2026-12-14 09:06:00 -> OFFLINE
+ 2026-12-14 09:09:00 -> ONLINE
+ 2026-12-14 09:12:00 -> OFFLINE
+ 2026-12-14 09:30:00 -> ONLINE
+ 2026-12-15 10:00:00 -> OFFLINE
+ 2026-12-15 10:10:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM08
+Location: Warehouse
+Camera Type: PTZ
+Current Status: ONLINE
+Uptime: 3296.00 minutes (99.88%)
+Downtime: 4.00 minutes (0.12%)
+Disconnections: 3
+Average Recovery Time: 1.33 minutes
+Average Packet Loss: 0.30%
+Average Latency: 20.33 ms
+Risk Score: 20.21 / 100 (LOW)
+Maintenance Recommendation: Inspect network stability and camera power; repeated disconnections detected.
+Hourly disconnection counts:
+ Hour 9:00 - 3 failure(s) [REPEATED FAILURE PATTERN]
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 09:01:00 -> ONLINE
+ 2026-12-14 09:03:00 -> OFFLINE
+ 2026-12-14 09:04:00 -> ONLINE
+ 2026-12-14 09:06:00 -> OFFLINE
+ 2026-12-14 09:08:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM09
+Location: Loading Bay
+Camera Type: Bullet
+Current Status: ONLINE
+Uptime: 3250.00 minutes (98.48%)
+Downtime: 50.00 minutes (1.52%)
+Disconnections: 2
+Average Recovery Time: 25.00 minutes
+Average Packet Loss: 0.99%
+Average Latency: 39.33 ms
+Risk Score: 16.58 / 100 (LOW)
+Maintenance Recommendation: No immediate maintenance action indicated; continue routine monitoring.
+Hourly disconnection counts:
+ Hour 10:00 - 1 failure(s)
+ Hour 14:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 10:00:00 -> OFFLINE
+ 2026-12-14 10:20:00 -> ONLINE
+ 2026-12-14 18:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 14:00:00 -> OFFLINE
+ 2026-12-15 14:30:00 -> ONLINE
+ 2026-12-15 20:00:00 -> ONLINE
+ 2026-12-16 08:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM10
+Location: Customer Area
+Camera Type: IP
+Current Status: ONLINE
+Uptime: 3265.00 minutes (98.94%)
+Downtime: 35.00 minutes (1.06%)
+Disconnections: 2
+Average Recovery Time: 17.50 minutes
+Average Packet Loss: 0.99%
+Average Latency: 39.33 ms
+Risk Score: 16.42 / 100 (LOW)
+Maintenance Recommendation: No immediate maintenance action indicated; continue routine monitoring.
+Hourly disconnection counts:
+ Hour 16:00 - 1 failure(s)
+ Hour 18:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 16:00:00 -> OFFLINE
+ 2026-12-14 16:15:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-15 18:00:00 -> OFFLINE
+ 2026-12-15 18:20:00 -> ONLINE
+ 2026-12-16 00:00:00 -> ONLINE
+ 2026-12-16 08:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+STORE SUMMARY
+Cameras: 5 | Online: 5 | Offline: 0
+
+STORE ID: STORE203
+------------------------------------------------------------
+
+Camera ID: CAM11
+Location: Main Entrance
+Camera Type: IP
+Current Status: ONLINE
+Uptime: 3300.00 minutes (100.00%)
+Downtime: 0.00 minutes (0.00%)
+Disconnections: 0
+Average Recovery Time: 0.00 minutes
+Average Packet Loss: 9.56%
+Average Latency: 441.11 ms
+Risk Score: 36.76 / 100 (MEDIUM)
+Maintenance Recommendation: Ask network administrator to inspect packet loss, latency and switch connectivity.
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 12:00:00 -> ONLINE
+ 2026-12-14 16:00:00 -> ONLINE
+ 2026-12-14 20:00:00 -> ONLINE
+ 2026-12-15 00:00:00 -> ONLINE
+ 2026-12-15 04:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-15 16:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM12
+Location: Billing Counter
+Camera Type: Dome
+Current Status: ONLINE
+Uptime: 3300.00 minutes (100.00%)
+Downtime: 0.00 minutes (0.00%)
+Disconnections: 0
+Average Recovery Time: 0.00 minutes
+Average Packet Loss: 9.56%
+Average Latency: 441.11 ms
+Risk Score: 36.76 / 100 (MEDIUM)
+Maintenance Recommendation: Ask network administrator to inspect packet loss, latency and switch connectivity.
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 12:00:00 -> ONLINE
+ 2026-12-14 16:00:00 -> ONLINE
+ 2026-12-14 20:00:00 -> ONLINE
+ 2026-12-15 00:00:00 -> ONLINE
+ 2026-12-15 04:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-15 16:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM13
+Location: Warehouse
+Camera Type: PTZ
+Current Status: OFFLINE
+Uptime: 60.00 minutes (1.82%)
+Downtime: 3240.00 minutes (98.18%)
+Disconnections: 1
+Average Recovery Time: 0.00 minutes
+Average Packet Loss: 9.56%
+Average Latency: 392.22 ms
+Risk Score: 75.41 / 100 (HIGH)
+Maintenance Recommendation: Urgent inspection: low uptime; check power, cabling and camera hardware.
+CRITICAL ALERT: Offline for 180.00 minutes.
+Hourly disconnection counts:
+ Hour 9:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 12:00:00 -> OFFLINE
+ 2026-12-14 18:00:00 -> OFFLINE
+ 2026-12-15 00:00:00 -> OFFLINE
+ 2026-12-15 06:00:00 -> OFFLINE
+ 2026-12-15 12:00:00 -> OFFLINE
+ 2026-12-15 18:00:00 -> OFFLINE
+ 2026-12-16 06:00:00 -> OFFLINE
+ 2026-12-16 12:00:00 -> OFFLINE
+
+Camera ID: CAM14
+Location: Loading Bay
+Camera Type: Bullet
+Current Status: ONLINE
+Uptime: 3299.00 minutes (99.97%)
+Downtime: 1.00 minutes (0.03%)
+Disconnections: 1
+Average Recovery Time: 1.00 minutes
+Average Packet Loss: 0.56%
+Average Latency: 25.78 ms
+Risk Score: 8.40 / 100 (LOW)
+Maintenance Recommendation: No immediate maintenance action indicated; continue routine monitoring.
+Hourly disconnection counts:
+ Hour 9:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 09:01:00 -> ONLINE
+ 2026-12-14 12:00:00 -> ONLINE
+ 2026-12-14 16:00:00 -> ONLINE
+ 2026-12-14 20:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-15 16:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM15
+Location: Customer Area
+Camera Type: IP
+Current Status: ONLINE
+Uptime: 3270.00 minutes (99.09%)
+Downtime: 30.00 minutes (0.91%)
+Disconnections: 1
+Average Recovery Time: 30.00 minutes
+Average Packet Loss: 3.31%
+Average Latency: 127.78 ms
+Risk Score: 18.30 / 100 (LOW)
+Maintenance Recommendation: Ask network administrator to inspect packet loss, latency and switch connectivity.
+Hourly disconnection counts:
+ Hour 11:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 11:00:00 -> OFFLINE
+ 2026-12-14 11:30:00 -> ONLINE
+ 2026-12-14 15:00:00 -> ONLINE
+ 2026-12-14 19:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-15 16:00:00 -> ONLINE
+ 2026-12-16 08:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+STORE SUMMARY
+Cameras: 5 | Online: 4 | Offline: 1
+
+STORE ID: STORE204
+------------------------------------------------------------
+
+Camera ID: CAM16
+Location: Main Entrance
+Camera Type: IP
+Current Status: ONLINE
+Uptime: 3262.00 minutes (98.85%)
+Downtime: 38.00 minutes (1.15%)
+Disconnections: 1
+Average Recovery Time: 38.00 minutes
+Average Packet Loss: 3.31%
+Average Latency: 127.78 ms
+Risk Score: 18.39 / 100 (LOW)
+Maintenance Recommendation: Ask network administrator to inspect packet loss, latency and switch connectivity.
+Hourly disconnection counts:
+ Hour 11:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 11:02:00 -> OFFLINE
+ 2026-12-14 11:40:00 -> ONLINE
+ 2026-12-14 15:00:00 -> ONLINE
+ 2026-12-14 19:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-15 16:00:00 -> ONLINE
+ 2026-12-16 08:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM17
+Location: Billing Counter
+Camera Type: Dome
+Current Status: ONLINE
+Uptime: 3278.00 minutes (99.33%)
+Downtime: 22.00 minutes (0.67%)
+Disconnections: 1
+Average Recovery Time: 22.00 minutes
+Average Packet Loss: 3.31%
+Average Latency: 127.78 ms
+Risk Score: 18.22 / 100 (LOW)
+Maintenance Recommendation: Ask network administrator to inspect packet loss, latency and switch connectivity.
+Hourly disconnection counts:
+ Hour 10:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 10:58:00 -> OFFLINE
+ 2026-12-14 11:20:00 -> ONLINE
+ 2026-12-14 15:00:00 -> ONLINE
+ 2026-12-14 19:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-15 16:00:00 -> ONLINE
+ 2026-12-16 08:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM18
+Location: Warehouse
+Camera Type: PTZ
+Current Status: ONLINE
+Uptime: 3280.00 minutes (99.39%)
+Downtime: 20.00 minutes (0.61%)
+Disconnections: 2
+Average Recovery Time: 10.00 minutes
+Average Packet Loss: 0.99%
+Average Latency: 39.33 ms
+Risk Score: 16.26 / 100 (LOW)
+Maintenance Recommendation: No immediate maintenance action indicated; continue routine monitoring.
+Hourly disconnection counts:
+ Hour 9:00 - 2 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 09:05:00 -> ONLINE
+ 2026-12-14 13:00:00 -> ONLINE
+ 2026-12-14 17:00:00 -> ONLINE
+ 2026-12-15 09:00:00 -> OFFLINE
+ 2026-12-15 09:15:00 -> ONLINE
+ 2026-12-15 13:00:00 -> ONLINE
+ 2026-12-16 08:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM19
+Location: Loading Bay
+Camera Type: Bullet
+Current Status: ONLINE
+Uptime: 3284.00 minutes (99.52%)
+Downtime: 16.00 minutes (0.48%)
+Disconnections: 3
+Average Recovery Time: 5.33 minutes
+Average Packet Loss: 0.30%
+Average Latency: 20.33 ms
+Risk Score: 20.33 / 100 (LOW)
+Maintenance Recommendation: Inspect network stability and camera power; repeated disconnections detected.
+Hourly disconnection counts:
+ Hour 9:00 - 3 failure(s) [REPEATED FAILURE PATTERN]
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 09:02:00 -> ONLINE
+ 2026-12-14 09:04:00 -> OFFLINE
+ 2026-12-14 09:06:00 -> ONLINE
+ 2026-12-14 09:08:00 -> OFFLINE
+ 2026-12-14 09:20:00 -> ONLINE
+ 2026-12-15 09:00:00 -> ONLINE
+ 2026-12-15 13:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM20
+Location: Customer Area
+Camera Type: IP
+Current Status: ONLINE
+Uptime: 3270.00 minutes (99.09%)
+Downtime: 30.00 minutes (0.91%)
+Disconnections: 1
+Average Recovery Time: 30.00 minutes
+Average Packet Loss: 0.99%
+Average Latency: 39.33 ms
+Risk Score: 10.12 / 100 (LOW)
+Maintenance Recommendation: No immediate maintenance action indicated; continue routine monitoring.
+Hourly disconnection counts:
+ Hour 10:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 10:00:00 -> OFFLINE
+ 2026-12-14 10:30:00 -> ONLINE
+ 2026-12-14 14:00:00 -> ONLINE
+ 2026-12-14 18:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-15 16:00:00 -> ONLINE
+ 2026-12-16 08:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+STORE SUMMARY
+Cameras: 5 | Online: 5 | Offline: 0
+
+STORE ID: STORE205
+------------------------------------------------------------
+
+Camera ID: CAM21
+Location: Main Entrance
+Camera Type: IP
+Current Status: ONLINE
+Uptime: 3276.00 minutes (99.27%)
+Downtime: 24.00 minutes (0.73%)
+Disconnections: 3
+Average Recovery Time: 8.00 minutes
+Average Packet Loss: 0.30%
+Average Latency: 20.33 ms
+Risk Score: 20.42 / 100 (LOW)
+Maintenance Recommendation: Inspect network stability and camera power; repeated disconnections detected.
+Hourly disconnection counts:
+ Hour 9:00 - 3 failure(s) [REPEATED FAILURE PATTERN]
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 09:03:00 -> ONLINE
+ 2026-12-14 09:06:00 -> OFFLINE
+ 2026-12-14 09:09:00 -> ONLINE
+ 2026-12-14 09:12:00 -> OFFLINE
+ 2026-12-14 09:30:00 -> ONLINE
+ 2026-12-15 10:00:00 -> ONLINE
+ 2026-12-15 14:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM22
+Location: Billing Counter
+Camera Type: Dome
+Current Status: ONLINE
+Uptime: 3290.00 minutes (99.70%)
+Downtime: 10.00 minutes (0.30%)
+Disconnections: 1
+Average Recovery Time: 10.00 minutes
+Average Packet Loss: 0.99%
+Average Latency: 39.33 ms
+Risk Score: 9.91 / 100 (LOW)
+Maintenance Recommendation: No immediate maintenance action indicated; continue routine monitoring.
+Hourly disconnection counts:
+ Hour 10:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 10:00:00 -> OFFLINE
+ 2026-12-14 10:10:00 -> ONLINE
+ 2026-12-14 14:00:00 -> ONLINE
+ 2026-12-14 18:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-15 16:00:00 -> ONLINE
+ 2026-12-16 08:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM23
+Location: Warehouse
+Camera Type: PTZ
+Current Status: ONLINE
+Uptime: 3284.00 minutes (99.52%)
+Downtime: 16.00 minutes (0.48%)
+Disconnections: 3
+Average Recovery Time: 5.33 minutes
+Average Packet Loss: 0.30%
+Average Latency: 20.33 ms
+Risk Score: 20.33 / 100 (LOW)
+Maintenance Recommendation: Inspect network stability and camera power; repeated disconnections detected.
+Hourly disconnection counts:
+ Hour 9:00 - 3 failure(s) [REPEATED FAILURE PATTERN]
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 09:02:00 -> ONLINE
+ 2026-12-14 09:04:00 -> OFFLINE
+ 2026-12-14 09:06:00 -> ONLINE
+ 2026-12-14 09:08:00 -> OFFLINE
+ 2026-12-14 09:20:00 -> ONLINE
+ 2026-12-15 10:00:00 -> ONLINE
+ 2026-12-15 14:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM24
+Location: Loading Bay
+Camera Type: Bullet
+Current Status: ONLINE
+Uptime: 3255.00 minutes (98.64%)
+Downtime: 45.00 minutes (1.36%)
+Disconnections: 2
+Average Recovery Time: 22.50 minutes
+Average Packet Loss: 0.99%
+Average Latency: 39.33 ms
+Risk Score: 16.53 / 100 (LOW)
+Maintenance Recommendation: No immediate maintenance action indicated; continue routine monitoring.
+Hourly disconnection counts:
+ Hour 8:00 - 1 failure(s)
+ Hour 10:00 - 1 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 10:00:00 -> OFFLINE
+ 2026-12-14 10:20:00 -> ONLINE
+ 2026-12-14 14:00:00 -> ONLINE
+ 2026-12-14 18:00:00 -> ONLINE
+ 2026-12-15 08:00:00 -> OFFLINE
+ 2026-12-15 08:25:00 -> ONLINE
+ 2026-12-15 12:00:00 -> ONLINE
+ 2026-12-16 08:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+Camera ID: CAM25
+Location: Customer Area
+Camera Type: IP
+Current Status: ONLINE
+Uptime: 3266.00 minutes (98.97%)
+Downtime: 34.00 minutes (1.03%)
+Disconnections: 2
+Average Recovery Time: 17.00 minutes
+Average Packet Loss: 0.99%
+Average Latency: 39.33 ms
+Risk Score: 16.41 / 100 (LOW)
+Maintenance Recommendation: No immediate maintenance action indicated; continue routine monitoring.
+Hourly disconnection counts:
+ Hour 9:00 - 2 failure(s)
+Status history:
+ 2026-12-14 08:00:00 -> ONLINE
+ 2026-12-14 09:00:00 -> OFFLINE
+ 2026-12-14 09:04:00 -> ONLINE
+ 2026-12-14 13:00:00 -> ONLINE
+ 2026-12-14 17:00:00 -> ONLINE
+ 2026-12-15 09:00:00 -> OFFLINE
+ 2026-12-15 09:30:00 -> ONLINE
+ 2026-12-15 13:00:00 -> ONLINE
+ 2026-12-16 08:00:00 -> ONLINE
+ 2026-12-16 15:00:00 -> ONLINE
+
+STORE SUMMARY
+Cameras: 5 | Online: 5 | Offline: 0
+
+============================================================
+STORE HEALTH RANKING (importance-weighted uptime)
+1. STORE202 - 99.28% uptime
+2. STORE205 - 99.20% uptime
+3. STORE204 - 99.19% uptime
+4. STORE201 - 95.62% uptime
+5. STORE203 - 73.69% uptime
+
+ROLE-BASED ALERT SUMMARY
+[STORE MANAGER] Review current offline cameras and extended outages.
+[NETWORK ADMIN] Review packet loss, latency and repeated hourly disconnections.
+[REGIONAL MANAGER] Compare store health ranking and high-risk cameras.
+
+Note: Risk score is a configurable rule-based indicator, not a machine-learning prediction or failure probability.
+Report generated successfully.

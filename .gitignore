@@ -1,0 +1,16 @@
+
+# Compiled executables
+*.exe
+*.o
+*.obj
+*.dll
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment secrets
+.env

@@ -1,0 +1,69 @@
+============================================================
+ CCTV CAMERA FLAPPING AND PRIORITISED ALERT REPORT
+============================================================
+
+CAMERA FLAPPING STATUS
+Window: 10 minutes | Threshold: 3 disconnections
+------------------------------------------------------------
+STORE201 | CAM03 | FLAPPING | Max disconnections in window: 3
+STORE203 | CAM13 | NOT FLAPPING | Max disconnections in window: 1
+STORE203 | CAM11 | NOT FLAPPING | Max disconnections in window: 0
+STORE202 | CAM06 | FLAPPING | Max disconnections in window: 3
+STORE205 | CAM21 | NOT FLAPPING | Max disconnections in window: 2
+STORE201 | CAM05 | NOT FLAPPING | Max disconnections in window: 1
+STORE204 | CAM16 | NOT FLAPPING | Max disconnections in window: 1
+STORE205 | CAM23 | FLAPPING | Max disconnections in window: 3
+STORE201 | CAM04 | FLAPPING | Max disconnections in window: 3
+STORE202 | CAM09 | NOT FLAPPING | Max disconnections in window: 1
+STORE204 | CAM18 | NOT FLAPPING | Max disconnections in window: 1
+STORE204 | CAM19 | FLAPPING | Max disconnections in window: 3
+STORE202 | CAM08 | FLAPPING | Max disconnections in window: 3
+STORE205 | CAM24 | NOT FLAPPING | Max disconnections in window: 1
+STORE203 | CAM12 | NOT FLAPPING | Max disconnections in window: 0
+STORE203 | CAM15 | NOT FLAPPING | Max disconnections in window: 1
+STORE202 | CAM10 | NOT FLAPPING | Max disconnections in window: 1
+STORE205 | CAM25 | NOT FLAPPING | Max disconnections in window: 1
+STORE202 | CAM07 | NOT FLAPPING | Max disconnections in window: 2
+STORE203 | CAM14 | NOT FLAPPING | Max disconnections in window: 1
+STORE204 | CAM20 | NOT FLAPPING | Max disconnections in window: 1
+STORE204 | CAM17 | NOT FLAPPING | Max disconnections in window: 1
+STORE201 | CAM01 | NOT FLAPPING | Max disconnections in window: 0
+STORE205 | CAM22 | NOT FLAPPING | Max disconnections in window: 1
+STORE201 | CAM02 | NOT FLAPPING | Max disconnections in window: 0
+
+PRIORITISED ALERTS (highest score first)
+Priority Score = Risk Score x Importance
+------------------------------------------------------------
+1. CAM03 | Store: STORE201 | Importance: 5 | Risk Score: 62.87 | Priority Score: 314.35 | Priority: CRITICAL
+2. CAM13 | Store: STORE203 | Importance: 4 | Risk Score: 75.41 | Priority Score: 301.65 | Priority: CRITICAL
+3. CAM11 | Store: STORE203 | Importance: 5 | Risk Score: 36.76 | Priority Score: 183.78 | Priority: HIGH
+4. CAM06 | Store: STORE202 | Importance: 5 | Risk Score: 26.50 | Priority Score: 132.49 | Priority: MEDIUM
+5. CAM21 | Store: STORE205 | Importance: 5 | Risk Score: 20.42 | Priority Score: 102.09 | Priority: MEDIUM
+6. CAM05 | Store: STORE201 | Importance: 3 | Risk Score: 33.10 | Priority Score: 99.30 | Priority: MEDIUM
+7. CAM16 | Store: STORE204 | Importance: 5 | Risk Score: 18.39 | Priority Score: 91.93 | Priority: MEDIUM
+8. CAM23 | Store: STORE205 | Importance: 4 | Risk Score: 20.33 | Priority Score: 81.33 | Priority: MEDIUM
+9. CAM04 | Store: STORE201 | Importance: 1 | Risk Score: 69.40 | Priority Score: 69.40 | Priority: MEDIUM
+10. CAM09 | Store: STORE202 | Importance: 4 | Risk Score: 16.58 | Priority Score: 66.33 | Priority: MEDIUM
+11. CAM18 | Store: STORE204 | Importance: 4 | Risk Score: 16.26 | Priority Score: 65.05 | Priority: MEDIUM
+12. CAM19 | Store: STORE204 | Importance: 3 | Risk Score: 20.33 | Priority Score: 61.00 | Priority: MEDIUM
+13. CAM08 | Store: STORE202 | Importance: 3 | Risk Score: 20.21 | Priority Score: 60.62 | Priority: MEDIUM
+14. CAM24 | Store: STORE205 | Importance: 3 | Risk Score: 16.53 | Priority Score: 49.59 | Priority: LOW
+15. CAM12 | Store: STORE203 | Importance: 1 | Risk Score: 36.76 | Priority Score: 36.76 | Priority: LOW
+16. CAM15 | Store: STORE203 | Importance: 2 | Risk Score: 18.30 | Priority Score: 36.60 | Priority: LOW
+17. CAM10 | Store: STORE202 | Importance: 2 | Risk Score: 16.42 | Priority Score: 32.84 | Priority: LOW
+18. CAM25 | Store: STORE205 | Importance: 2 | Risk Score: 16.41 | Priority Score: 32.82 | Priority: LOW
+19. CAM07 | Store: STORE202 | Importance: 1 | Risk Score: 26.77 | Priority Score: 26.77 | Priority: LOW
+20. CAM14 | Store: STORE203 | Importance: 3 | Risk Score: 8.40 | Priority Score: 25.21 | Priority: LOW
+21. CAM20 | Store: STORE204 | Importance: 2 | Risk Score: 10.12 | Priority Score: 20.24 | Priority: LOW
+22. CAM17 | Store: STORE204 | Importance: 1 | Risk Score: 18.22 | Priority Score: 18.22 | Priority: LOW
+23. CAM01 | Store: STORE201 | Importance: 5 | Risk Score: 2.14 | Priority Score: 10.71 | Priority: LOW
+24. CAM22 | Store: STORE205 | Importance: 1 | Risk Score: 9.91 | Priority Score: 9.91 | Priority: LOW
+25. CAM02 | Store: STORE201 | Importance: 1 | Risk Score: 2.14 | Priority Score: 2.14 | Priority: LOW
+
+PRIORITY LEVEL THRESHOLDS
+CRITICAL: score >= 250.00
+HIGH: score >= 150.00
+MEDIUM: score >= 50.00
+LOW: score < 50.00
+
+Existing risk score calculation and store health ranking are unchanged.
